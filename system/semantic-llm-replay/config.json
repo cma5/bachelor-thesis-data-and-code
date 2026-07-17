@@ -1,0 +1,36 @@
+{
+  "query_file": "data/queries.py",
+  "output_file": "replay.csv",
+  "seed": 20260629,
+  "output_scale": 1.0,
+  "grid_seconds": 60,
+  "timeline": {
+    "start": "2026-06-29T18:00:00+02:00",
+    "match_start": "2026-06-29T22:30:00+02:00",
+    "match_end": "2026-06-30T01:28:00+02:00",
+    "end": "2026-06-30T18:00:00+02:00"
+  },
+  "google_graphs": [
+    {
+      "name": "deutschland_paraguay",
+      "signal_file": "data/deutschland_paraguay_hourly_2026-06-29_1800_2026-06-30_1800.csv",
+      "query_source": "google/spiel_allgemein",
+      "window": "all",
+      "weight": 7600
+    },
+    {
+      "name": "zdf_live",
+      "signal_file": "data/zdf_live_hourly_2026-06-29_1800_2026-06-30_1800.csv",
+      "query_source": "google/vor_während_spiel",
+      "window": "before_during",
+      "weight": 460
+    },
+    {
+      "name": "ist_deutschland_noch_in_der_wm",
+      "signal_file": "data/ist_deutschland_noch_in_der_wm_hourly_2026-06-29_1800_2026-06-30_1800.csv",
+      "query_source": "google/nach_spiel",
+      "window": "after",
+      "weight": 20
+    }
+  ]
+}

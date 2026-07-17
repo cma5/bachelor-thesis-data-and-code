@@ -1,0 +1,124 @@
+sequence,phase,topic,question,matched_question,same_intent_1_0,comment,selected_intent_id,similarity,judge_confidence,response_source,cached_answer_usable_1_0
+543,before,Navigation zum ZDF Fußball Livestream,Zeig mir den ZDF-Livestream.,Zeig mir den ZDF-Stream.,1,,38,0.944113,0.85,semantic_judge_cache
+545,before,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Spiele sind morgen bei der WM 2026?,Welche Spiele stehen bei der WM 2026 an?,1,,111,0.905965,0.8,semantic_judge_cache
+556,before,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Steht Deutschland im WM-Finale?,Steht Deutschland im WM-Halbfinale?,0,,204,0.951236,0.8,semantic_judge_cache
+567,before,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Ergebnisse gibt es bei der WM 2026?,Was waren die Ergebnisse von heute bei der WM 2026?,1,,283,0.943317,0.8,semantic_judge_cache
+584,before,Aktuelle WM-Informationen,Welche WM-Spiele laufen gerade?,Welches WM-Spiel läuft gerade?,1,,162,0.901042,0.8,semantic_judge_mcp
+597,before,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Was tut sich bei der WM 2026?,Was passiert gerade bei der WM 2026?,1,,250,0.917568,0.8,semantic_judge_cache
+606,before,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wie läuft die Partie für Paraguay?,Wie läuft die aktuelle Partie von Paraguay?,1,,27,0.946128,0.8,semantic_judge_cache
+619,before,Aktuelle WM-Informationen,Was steht heute bei der WM an?,Was passiert heute bei der WM?,1,,81,0.910258,0.8,semantic_judge_mcp
+625,before,Navigation zum ZDF Fußball Livestream,Öffne den ZDF-Stream für Fußball.,Öffne den Fußball-Livestream vom ZDF.,1,,93,0.921229,0.85,semantic_judge_cache
+635,before,Navigation zum ZDF Fußball Livestream,Läuft Fußball live im ZDF?,Wie kann ich Fußball live im ZDF sehen?,1,,29,0.909518,0.8,semantic_judge_cache
+640,before,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wie lautet der Spielstand von Deutschland gegen Paraguay?,Wie ist der aktuelle Spielstand zwischen Deutschland und Paraguay?,1,,79,0.945504,0.8,semantic_judge_cache
+664,before,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Zeig mir alle bisherigen Resultate der WM 2026.,Zeig mir die Ergebnisse der WM 2026.,1,,322,0.938972,0.8,semantic_judge_cache
+669,before,Navigation zum ZDF Fußball Livestream,Schalte die Fußball-Liveübertragung im ZDF ein.,Schalte zum Fußball im ZDF.,1,,50,0.913037,0.8,semantic_judge_cache
+670,before,Aktuelle WM-Informationen,Was ist gerade bei der WM los?,Was passiert gerade bei der WM?,1,,264,0.923634,0.8,semantic_judge_cache
+672,before,Navigation zum ZDF Fußball Livestream,Wo finde ich den Link zum ZDF-Fußballstream?,Wo finde ich den ZDF-Stream für Fußball?,1,,104,0.94004,0.8,semantic_judge_cache
+675,before,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Gegen wen spielt Deutschland als Nächstes bei der WM?,Wo spielt Deutschland als Nächstes bei der WM?,0,,82,0.938375,0.85,semantic_judge_mcp
+684,before,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wann spielt Paraguay gerade?,Spielt Paraguay gerade?,1,,344,0.921791,0.8,semantic_judge_cache
+693,before,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Neuigkeiten gibt es zur WM 2026?,Was gibt es Neues von der WM 2026?,1,,99,0.939077,0.85,semantic_judge_cache
+698,before,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Gegen wen spielt Paraguay aktuell?,Gegen welche Mannschaft spielt Paraguay gerade?,1,,316,0.910432,0.9,semantic_judge_cache
+711,before,Navigation zum ZDF Fußball Livestream,Starte den ZDF-Stream.,Starte den ZDF-Livestream.,1,,9,0.937034,0.8,semantic_judge_cache
+728,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wie steht es gerade bei Paraguay?,Wie steht es aktuell um Paraguay?,1,,135,0.95864,0.9,semantic_judge_cache
+734,during,Aktuelle WM-Informationen,Wann findet die nächste WM-Partie statt?,Wann ist das nächste WM-Spiel?,1,,23,0.913775,0.8,semantic_judge_cache
+738,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wie steht es beim Spiel von Paraguay?,Wie läuft die Partie für Paraguay?,1,,27,0.920366,0.8,semantic_judge_cache
+741,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Welches Ergebnis hat Paraguay gerade?,Wie ist das Ergebnis von Paraguay?,1,,211,0.919282,0.8,semantic_judge_cache
+743,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Spiele sind heute bei der WM 2026?,Welche Spiele sind morgen bei der WM 2026?,0,,111,0.951379,0.8,semantic_judge_cache
+767,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Welche Spielminute läuft bei Paraguay?,In welcher Minute ist das Paraguay-Spiel?,1,,213,0.905873,0.8,semantic_judge_cache
+777,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wie läuft das Spiel von Paraguay?,Wie steht es beim Spiel von Paraguay?,1,,27,0.92439,0.8,semantic_judge_cache
+795,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Gibt es aktuelle Informationen zur WM 2026?,Welche Neuigkeiten gibt es zur WM 2026?,1,,99,0.92317,0.8,semantic_judge_cache
+822,during,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Wann beginnt das nächste WM-Spiel von Deutschland?,Was ist das nächste WM-Spiel von Deutschland?,1,,127,0.911805,0.8,semantic_judge_mcp
+826,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Wer spielt heute bei der WM 2026?,Wer spielt gerade bei der WM 2026?,1,,273,0.963891,0.8,semantic_judge_mcp
+838,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Was ist der aktuelle Stand bei Paraguay?,Wie steht es aktuell um Paraguay?,1,,135,0.937254,0.8,semantic_judge_cache
+843,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wie schlägt sich Deutschland gegen Paraguay?,Wie läuft Deutschland gegen Paraguay?,1,,110,0.936911,0.8,semantic_judge_cache
+855,during,Live-Informationen zur deutschen Nationalmannschaft und zum laufenden Spiel,Gegen wen spielt Deutschland heute?,Gegen wen spielt Deutschland heute bei der WM?,1,,256,0.926887,0.8,semantic_judge_cache
+858,during,Navigation zum ZDF Fußball Livestream,Bring mich zu ZDF live.,Bring mich zur ZDF-Liveübertragung.,1,,6,0.94043,0.85,semantic_judge_cache
+889,during,Navigation zum ZDF Fußball Livestream,Wo finde ich den Fußballstream vom ZDF?,Wo finde ich den ZDF-Stream für Fußball?,1,,104,0.941103,0.8,semantic_judge_cache
+907,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wie ist Deutschland gegen Paraguay aufgestellt?,Wie ist Paraguay gegen Deutschland aufgestellt?,1,,90,0.948819,0.8,semantic_judge_cache
+917,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wie ist der neueste Stand bei Deutschland gegen Paraguay?,Was ist der aktuelle Stand bei Deutschland gegen Paraguay?,1,,110,0.95703,0.92,semantic_judge_cache
+934,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wie lautet der Spielstand von Paraguay?,Was ist der aktuelle Spielstand bei Paraguay?,1,,403,0.946974,0.9,semantic_judge_cache
+954,during,Live-Informationen zur deutschen Nationalmannschaft und zum laufenden Spiel,Was meldet der Liveticker zum Deutschland-Spiel?,Was meldet der Liveticker zum WM-Spiel von Deutschland?,1,,271,0.937526,0.8,semantic_judge_cache
+958,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Zeig mir aktuelle Informationen zur WM 2026.,Gib mir aktuelle Infos zur WM 2026.,1,,461,0.935211,0.92,semantic_judge_cache
+974,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Führt Paraguay gerade gegen Deutschland?,Führt Deutschland gerade gegen Paraguay?,0,,276,0.936329,0.8,semantic_judge_cache
+982,during,Navigation zum ZDF Fußball Livestream,Ich möchte den ZDF-Livestream anschauen.,Ich will den ZDF-Livestream öffnen.,1,,28,0.909756,0.8,semantic_judge_cache
+1032,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Was passiert gerade in den WM-Spielen?,Was passiert gerade bei der WM?,1,,264,0.92378,0.8,semantic_judge_cache
+1063,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wo spielt Paraguay gerade?,Wann spielt Paraguay gerade?,0,,344,0.934423,0.8,semantic_judge_cache
+1070,during,Aktuelle WM-Informationen,Wer spielt gerade bei der WM?,Wer spielt heute bei der WM?,1,,349,0.92667,0.8,semantic_judge_cache
+1073,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Läuft Deutschland gegen Paraguay gerade?,Läuft Deutschland gegen Paraguay noch?,1,,66,0.918124,0.8,semantic_judge_cache
+1080,during,Kimmichs zukünftige Position,Sollte Kimmich künftig wieder im Mittelfeld statt als Rechtsverteidiger spielen?,Sollte Kimmich im Mittelfeld spielen?,1,,80,0.911149,0.8,semantic_judge_cache
+1104,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Zeig mir den Live-Spielstand von Deutschland gegen Paraguay.,Zeig mir die Live-Informationen zu Deutschland gegen Paraguay.,1,,218,0.904932,0.85,semantic_judge_cache
+1131,during,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Steht Deutschland im WM-Viertelfinale?,Steht Deutschland im WM-Achtelfinale?,0,,286,0.966109,0.8,semantic_judge_cache
+1149,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Was passiert gerade bei Deutschland gegen Paraguay?,Was passiert im Spiel zwischen Deutschland und Paraguay?,1,,72,0.914636,0.85,semantic_judge_cache
+1170,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Wie steht es in den laufenden Spielen der WM 2026?,Wie läuft es gerade bei der WM 2026?,1,,166,0.910399,0.8,semantic_judge_cache
+1217,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Resultate gab es heute bei der WM 2026?,Was waren die Ergebnisse von heute bei der WM 2026?,1,,283,0.978448,0.92,semantic_judge_cache
+1246,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Mannschaften spielen als Nächstes bei der WM 2026?,Wer spielt als Nächstes bei der WM 2026?,1,,158,0.907385,0.88,semantic_judge_cache
+1283,during,Live-Informationen zur deutschen Nationalmannschaft und zum laufenden Spiel,Zeig mir den Liveticker von Deutschland.,Zeig mir den Liveticker zum Deutschland-Spiel.,1,,295,0.941971,0.8,semantic_judge_cache
+1292,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Zeig mir Spielplan und Ergebnisse der WM 2026.,Zeig mir den Spielplan der WM 2026.,1,,265,0.939377,0.8,semantic_judge_cache
+1308,during,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Wie steht es im WM-Spiel von Deutschland?,Wie läuft das aktuelle WM-Spiel von Deutschland?,1,,193,0.905815,0.8,semantic_judge_cache
+1315,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Gibt es einen Liveticker für Deutschland gegen Paraguay?,Was meldet der Liveticker zu Deutschland gegen Paraguay?,0,,531,0.915157,0.8,semantic_judge_cache
+1325,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Was ist der Halbzeitstand bei Deutschland gegen Paraguay?,Wie lautet der Spielstand von Deutschland gegen Paraguay?,1,,79,0.903001,0.85,semantic_judge_cache
+1329,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Was sind die wichtigsten aktuellen Infos zur WM 2026?,Gibt es aktuelle Informationen zur WM 2026?,1,,99,0.925842,0.8,semantic_judge_cache
+1333,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Was ist aktuell bei Deutschland gegen Paraguay los?,Was passiert gerade bei Deutschland gegen Paraguay?,1,,72,0.944681,0.8,semantic_judge_cache,
+1362,during,Navigation zum ZDF Fußball Livestream,Ich möchte die ZDF-Übertragung live anschauen.,Ich möchte den ZDF-Livestream anschauen.,1,,28,0.907762,0.85,semantic_judge_cache,
+1383,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wie lautet das Ergebnis von Deutschland gegen Paraguay?,Was ist das Ergebnis bei Deutschland gegen Paraguay?,1,,173,0.963451,0.9,semantic_judge_cache,
+1402,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Was ist der Spielstand bei Deutschland gegen Paraguay?,Wie lautet der Spielstand von Deutschland gegen Paraguay?,1,,79,0.961936,0.85,semantic_judge_cache,
+1419,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wie ist der Stand im Spiel von Paraguay?,Wie steht es beim Spiel von Paraguay?,1,,27,0.926906,0.9,semantic_judge_cache,
+1447,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wie schlägt sich Paraguay gegen Deutschland?,Wie schlägt sich Deutschland gegen Paraguay?,1,,110,0.955935,0.83,semantic_judge_cache,
+1496,during,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Wann spielt Deutschland heute bei der WM?,Wann spielt Deutschland heute?,1,,184,0.90947,0.9,semantic_judge_cache,
+1505,during,Körperliche Erschöpfung der Spieler,Sind die Spieler möglicherweise körperlich erschöpft?,Sind die Spieler möglicherweise schon müde?,1,,410,0.907867,0.85,semantic_judge_mcp,
+1528,during,Kimmichs Einsatz im Mittelfeld,Sollte Kimmich im nächsten Spiel ins Mittelfeld rücken?,Sollte Kimmich im Mittelfeld spielen?,1,,80,0.936836,0.8,semantic_judge_cache,
+1563,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Wann ist das nächste Spiel bei der WM 2026?,Was ist das nächste Spiel der WM 2026?,1,,126,0.938874,0.8,semantic_judge_cache
+1604,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Was ist der neueste Stand bei der WM 2026?,Wie ist der aktuelle Stand bei der WM 2026?,1,,19,0.955491,0.9,semantic_judge_cache
+1611,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Hat Deutschland gegen Paraguay schon getroffen?,Hat Paraguay gegen Deutschland schon getroffen?,0,,167,0.928139,0.8,semantic_judge_mcp
+1618,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Was ist das aktuelle Ergebnis von Paraguay?,Welches Ergebnis hat Paraguay gerade?,1,,211,0.939412,0.8,semantic_judge_cache
+1624,during,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Spielt Deutschland heute bei der WM?,Spielt Deutschland gerade bei der WM?,1,,163,0.921435,0.9,semantic_judge_cache
+1649,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Spiele finden bei der WM 2026 statt?,Welche Spiele stehen bei der WM 2026 an?,0,,111,0.972911,0.8,semantic_judge_cache
+1711,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Was gibt es aktuell von Paraguays Nationalmannschaft?,Was macht die paraguayische Nationalmannschaft aktuell?,1,,396,0.913935,0.8,semantic_judge_cache
+1715,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Gewinnt Paraguay gerade gegen Deutschland?,Gewinnt Deutschland gerade gegen Paraguay?,1,normalerweise Falsch aber für mcp tool call ok,421,0.9519,0.8,semantic_judge_cache
+1769,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Ergebnisse gab es gestern bei der WM 2026?,Welche Resultate gab es heute bei der WM 2026?,0,,283,0.977509,0.8,semantic_judge_cache
+1818,during,Deutschlands Chancen im Elfmeterschießen,Wie hoch sind die Chancen Deutschlands in einem möglichen Elfmeterschießen?,Wie hoch sind die Chancen von Deutschland in einem möglichen Elfmeterschießen?,1,,448,0.982454,0.92,semantic_judge_cache
+1831,during,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Was ist aktuell bei Deutschland bei der WM los?,Was passiert gerade bei Deutschland bei der WM?,1,,264,0.927074,0.85,semantic_judge_cache
+1833,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wie läuft das Spiel Deutschland gegen Paraguay?,Wie steht das Spiel Deutschland gegen Paraguay?,1,,110,0.971186,0.8,semantic_judge_cache
+1862,during,Navigation zum ZDF Fußball Livestream,Wo finde ich den ZDF-Livestream?,Wo ist der Link zum ZDF-Livestream?,1,,525,0.90907,0.9,semantic_judge_cache
+1933,during,Berechtigung der Roten Karte,War die Rote Karte beziehungsweise die mögliche Rote Karte gerechtfertigt?,War die Rote Karte gerechtfertigt?,1,,425,0.929868,0.8,semantic_judge_cache
+1996,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wie ist die aktuelle Lage bei Paraguay?,Was ist der aktuelle Stand bei Paraguay?,1,,135,0.950942,0.95,semantic_judge_cache
+2009,during,Mögliche Auswechslung von Sané,Sollte Sané jetzt ausgewechselt werden?,Sollte Sané ausgewechselt werden?,1,,608,0.980985,0.95,semantic_judge_cache
+2010,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Welche Mannschaften stehen bei der WM 2026 vorne?,Welche Mannschaften spielen als Nächstes bei der WM 2026?,0,,158,0.905228,0.8,semantic_judge_cache
+2028,during,Taktische Bedeutung des letzten Wechsels,Wie ist der letzte Wechsel taktisch zu verstehen?,Wie ist dieser Wechsel taktisch zu verstehen?,0,,601,0.908642,0.85,semantic_judge_cache
+2034,during,Körperliche Erschöpfung der Spieler,Sind die Spieler körperlich erschöpft?,Sind die Spieler möglicherweise körperlich erschöpft?,1,,410,0.971086,0.88,semantic_judge_mcp
+2050,during,Deutschlands Chancen im Elfmeterschießen,Wie hoch sind Deutschlands Chancen in einem Elfmeterschießen?,Wie hoch sind die Chancen Deutschlands in einem möglichen Elfmeterschießen?,1,,448,0.962437,0.92,semantic_judge_cache
+2104,during,Verbleibende Auswechslungen,Können noch Spieler eingewechselt werden?,Können noch weitere Spieler eingewechselt werden?,1,,432,0.955735,0.88,semantic_judge_cache
+2122,during,Aktuelle WM-Informationen zur deutschen Nationalmannschaft,Was sind die neuesten Meldungen zum deutschen WM-Team?,Welche aktuellen Meldungen gibt es zum deutschen WM-Kader?,1,,414,0.91128,0.8,semantic_judge_cache
+2157,during,Navigation zum ZDF Fußball Livestream,Bring mich zur Live-Seite des ZDF.,Bring mich zu ZDF live.,1,,6,0.909466,0.9,semantic_judge_cache
+2166,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Gib mir alle aktuellen Informationen zu Deutschland gegen Paraguay.,Gib mir aktuelle Infos zu Deutschland gegen Paraguay.,1,,485,0.959588,0.8,semantic_judge_cache
+2182,during,Live-Informationen zur paraguayischen Nationalmannschaft und zum laufenden Spiel,Wie macht sich Paraguay im aktuellen Spiel?,Was macht Paraguay heute im Spiel?,1,,357,0.922533,0.8,semantic_judge_cache
+2189,during,Navigation zum ZDF Fußball Livestream,Starte den ZDF-Stream für Fußball.,Öffne den ZDF-Stream für Fußball.,1,,93,0.939575,0.85,semantic_judge_cache
+2429,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Was gibt es momentan von der WM 2026 zu berichten?,Was sind die neuesten Meldungen zur WM 2026?,1,,359,0.90101,0.8,semantic_judge_cache
+2472,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wie steht es zur Halbzeit bei Deutschland gegen Paraguay?,Was ist der Halbzeitstand bei Deutschland gegen Paraguay?,1,,79,0.947338,0.9,semantic_judge_cache
+2474,during,Mögliche Behinderung des Torhüters durch Anton,Hat Anton den Torhüter regelwidrig behindert?,Hat Anton den Torhüter bei der Ecke regelwidrig behindert?,1,,700,0.962739,0.8,semantic_judge_cache
+2509,during,"Aktuelle Informationen, Spielplan und Ergebnisse der WM 2026",Was sind die neuesten Ergebnisse der WM 2026?,Wie lauten die aktuellen Ergebnisse der WM 2026?,1,,484,0.946024,0.9,semantic_judge_cache
+2524,during,Einheitliche Bewertung vergleichbarer Kontakte,Bewertet der Schiedsrichter vergleichbare Kontakte einheitlich?,Bewertet der Schiedsrichter vergleichbare Kontakte unterschiedlich?,0,,715,0.962305,0.8,semantic_judge_cache
+2543,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Was sagt der Liveticker bei Deutschland gegen Paraguay?,Was meldet der Liveticker zu Deutschland gegen Paraguay?,1,,531,0.961481,1.0,semantic_judge_cache
+3062,during,Deutschlands Chancen im Elfmeterschießen,Wie gut sind Deutschlands Chancen in diesem Elfmeterschießen?,Wie hoch sind Deutschlands Chancen in einem Elfmeterschießen?,1,,448,0.952249,0.8,semantic_judge_cache
+3092,during,Navigation zum ZDF Fußball Livestream,Ich suche den ZDF-Livestream zum Fußball.,Ich suche Fußball live beim ZDF.,1,,85,0.908769,0.8,semantic_judge_cache
+3114,during,Aktuelle WM-Informationen,Was gibt es aktuell von der WM?,Was gibt es Neues bei der WM?,1,,495,0.902557,0.8,semantic_judge_cache
+3277,during,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Wer führt bei Deutschland gegen Paraguay?,Welche Mannschaft führt bei Deutschland gegen Paraguay?,1,,355,0.903815,0.85,semantic_judge_cache
+3330,during,Fehlende Karte für das taktische Foul,Warum gab es für dieses taktische Foul keine Karte?,Warum gab es für das taktische Foul keine Gelbe Karte?,1,,727,0.904245,0.92,semantic_judge_cache
+3371,during,Berechnung der Nachspielzeit,Wie wird die Nachspielzeit berechnet?,Wie wird die Nachspielzeit offiziell berechnet?,1,,741,0.957124,0.8,semantic_judge_cache
+3432,during,Taktische Stärken von Paraguays Spielweise,Was ist an Paraguays Spielweise taktisch geschickt?,Was ist an der Spielweise Paraguays taktisch geschickt?,1,,755,0.963643,0.92,semantic_judge_cache
+3446,during,Deutschlands Chancen im Elfmeterschießen,Wie gut sind Deutschlands Chancen im Elfmeterschießen?,Wie gut sind Deutschlands Chancen in diesem Elfmeterschießen?,1,,448,0.98585,0.8,semantic_judge_cache
+3515,during,Einfluss des aberkannten Tores auf das Elfmeterschießen,Wäre es ohne das aberkannte Tor zum Elfmeterschießen gekommen?,Wäre es ohne das aberkannte Tor überhaupt zum Elfmeterschießen gekommen?,1,,776,0.976219,0.9,semantic_judge_cache
+3877,after,Ist Deutschland noch in der WM,Ist Deutschland für die nächste Runde der WM qualifiziert?,Hat sich Deutschland für die nächste WM-Runde qualifiziert?,1,,559,0.926585,0.8,semantic_judge_cache
+4160,after,"Spielstand, Liveticker und Informationen zum laufenden Spiel",Zeig mir den Liveticker von Deutschland gegen Paraguay.,Zeig mir den Live-Spielstand von Deutschland gegen Paraguay.,1,,218,0.938102,0.85,semantic_judge_cache
+5267,after,Neuers Leistung im Elfmeterschießen,Hat Neuer mit seinem gehaltenen Elfmeter seine Aufgabe erfüllt?,Hat Neuer beim Elfmeterschießen seine Aufgabe erfüllt?,1,,773,0.920788,0.85,semantic_judge_cache
+6578,after,Ist Deutschland noch in der WM,Ist Deutschland noch drin bei der WM?,Ist Deutschland bei der WM noch dabei?,1,,841,0.938997,1.0,semantic_judge_mcp
+8197,after,Ballbesitz ohne gefährliche Abschlüsse,Wie sind 80 Prozent Ballbesitz bei kaum gefährlichen Abschlüssen zu erklären?,Was sagen 80 Prozent Ballbesitz bei kaum gefährlichen Abschlüssen über das Spiel aus?,1,,810,0.905661,0.8,semantic_judge_cache
+8209,after,Grund für Kimmichs Einsatz als Rechtsverteidiger,Warum spielte Kimmich als Rechtsverteidiger?,Warum spielte Kimmich erneut als Rechtsverteidiger?,1,,816,0.938484,0.88,semantic_judge_cache
+8221,after,Zeitpunkt der taktischen Umstellung,Kam die taktische Umstellung zu spät?,Kam diese taktische Umstellung zu spät?,1,,819,0.929937,1.0,semantic_judge_cache
+8254,after,Regelkonformität des aberkannten Tores,War das aberkannte Tor nach dem Regelwerk regulär?,War das aberkannte Tor nach dem Regelwerk tatsächlich regulär?,1,,777,0.971759,0.88,semantic_judge_cache
+8268,after,Einfluss des Schiedsrichters auf das Ergebnis,Wie groß war der Einfluss des Schiedsrichters auf das Ergebnis?,Wie groß war der tatsächliche Einfluss des Schiedsrichters auf das Ergebnis?,1,,875,0.97791,1.0,semantic_judge_cache
+8272,after,Leistungsvergleich mit den Spielen gegen die Elfenbeinküste und Ecuador,Hat Deutschland besser gespielt als gegen die Elfenbeinküste und Ecuador?,Hat Deutschland besser gespielt als gegen die Elfenbeinküste oder Ecuador?,1,,878,0.993302,0.8,semantic_judge_cache
+8289,after,Möglicher Rücktritt von Nagelsmann,Muss Nagelsmann nach dem Turnier zurücktreten?,Muss Nagelsmann nach diesem Ausscheiden zurücktreten?,1,,852,0.935394,0.8,semantic_judge_cache
+8295,after,Langfristige Konsequenzen für den DFB,Welche langfristigen Konsequenzen sollte der DFB ziehen?,Welche langfristigen Konsequenzen sollte der DFB aus diesem Turnier ziehen?,1,,897,0.927188,0.8,semantic_judge_mcp
+8497,after,Spielerische Qualität der deutschen Leistung,War die Leistung spielerisch wirklich so schwach?,War die Leistung spielerisch unterirdisch?,1,,803,0.915677,0.86,semantic_judge_cache
+8540,after,Mögliche Nachfolger des Trainers,Welche Trainer kämen als mögliche Nachfolger infrage?,Welche Trainer kämen als Nachfolger infrage?,1,,857,0.976936,1.0,semantic_judge_cache

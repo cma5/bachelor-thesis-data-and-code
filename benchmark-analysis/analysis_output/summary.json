@@ -1,0 +1,153 @@
+{
+  "data": {
+    "short_rows": 542,
+    "long_rows": 8545,
+    "excluded_long_sequences_leq": 542,
+    "evaluation_submitted_requests": 8003,
+    "evaluation_successful_responses": 7999,
+    "evaluation_transport_failures": 4
+  },
+  "configuration": {
+    "embedding_model": "text-embedding-3-small",
+    "chat_model": "gpt-5.4-mini",
+    "judge_and_planner_model": "gpt-5-nano",
+    "judge_reasoning_effort": "minimal",
+    "similarity_threshold": 0.9,
+    "semantic_top_k": 5,
+    "long_run_chat_generation": "mocked",
+    "short_run_chat_generation": "real"
+  },
+  "routing": {
+    "hit_count": 7360,
+    "hit_rate_pct": 92.012,
+    "exact_hit_count": 7237,
+    "exact_hit_rate_pct": 90.474,
+    "semantic_hit_count": 123,
+    "semantic_hit_rate_pct": 1.538,
+    "source_counts": {
+      "semantic_judge_cache": 113,
+      "exact_cache": 6641,
+      "llm": 594,
+      "semantic_judge_mcp": 10,
+      "exact_mcp": 596,
+      "mcp_route_created": 33,
+      "mcp_static_fallback": 12,
+      "no_response": 4
+    }
+  },
+  "latency_observed_long_after_cutoff_ms": {
+    "mean": 164.836,
+    "p50": 1.685,
+    "p90": 34.718,
+    "p95": 1353.675,
+    "p99": 2151.98
+  },
+  "short_real_run_tokens": {
+    "gpt-5-nano_prompt": 472717,
+    "gpt-5-nano_cached_prompt": 400640,
+    "gpt-5-nano_completion": 9596,
+    "gpt-5-nano_reasoning": 0,
+    "gpt-5.4-mini_prompt": 7815,
+    "gpt-5.4-mini_cached_prompt": 0,
+    "gpt-5.4-mini_completion": 36184,
+    "gpt-5.4-mini_reasoning": 0
+  },
+  "short_real_run_model_cost_usd_excluding_embeddings": {
+    "gpt-5-nano": 0.009445,
+    "gpt-5.4-mini": 0.168689
+  },
+  "model_calls_long_after_cutoff": {
+    "embedding_calls": 762,
+    "semantic_judge_calls": 137,
+    "planner_calls": 639,
+    "answer_generation_calls_mocked": 606,
+    "estimated_no_cache_model_calls": 15359,
+    "hybrid_model_calls": 1382,
+    "estimated_model_call_reduction_pct": 91.002,
+    "estimated_answer_generation_call_reduction_pct": 91.766,
+    "estimated_planner_call_reduction_pct": 92.012
+  },
+  "whole_workload_counterfactual": {
+    "estimated_hybrid_completion_tokens": 81182,
+    "estimated_no_cache_completion_tokens": 1085265,
+    "estimated_saved_completion_tokens": 1004083,
+    "estimated_completion_token_reduction_pct": 92.52,
+    "estimated_hybrid_model_cost_usd_excluding_embeddings": 0.314499,
+    "estimated_no_cache_model_cost_usd_excluding_embeddings": 4.33489,
+    "estimated_saved_model_cost_usd_excluding_embeddings": 4.020391,
+    "estimated_model_cost_reduction_pct": 92.745,
+    "mock_answer_completion_tokens_imputed": 63630,
+    "mock_answer_cost_usd_imputed": 0.296788,
+    "nonhit_judge_overhead_completion_tokens": 250,
+    "nonhit_judge_overhead_cost_usd": 0.000251
+  },
+  "semantic_quality": {
+    "annotated_semantic_hits": 123,
+    "correct_same_intent_hits": 110,
+    "false_hits": 13,
+    "semantic_precision_pct": 89.431,
+    "semantic_false_hit_rate_pct": 10.569,
+    "false_hit_rate_wilson_95_pct": [
+      6.281,
+      17.245
+    ],
+    "false_semantic_hits_as_share_of_successful_requests_pct": 0.163,
+    "correct_semantic_hits_as_share_of_successful_requests_pct": 1.375,
+    "answer_usability_labels_completed": 0,
+    "phase_breakdown": {
+      "after": {
+        "n": 14,
+        "false_hits": 0,
+        "false_hit_rate_pct": 0.0
+      },
+      "before": {
+        "n": 20,
+        "false_hits": 2,
+        "false_hit_rate_pct": 10.0
+      },
+      "during": {
+        "n": 89,
+        "false_hits": 11,
+        "false_hit_rate_pct": 12.36
+      }
+    },
+    "estimated_tokens_attributed_to_false_hits": 1761,
+    "estimated_cost_usd_attributed_to_false_hits": 0.007772,
+    "quality_adjusted_saved_completion_tokens": 1002322,
+    "quality_adjusted_completion_token_reduction_pct": 92.357,
+    "quality_adjusted_saved_model_cost_usd_excluding_embeddings": 4.012619,
+    "quality_adjusted_model_cost_reduction_pct": 92.566
+  },
+  "hit_counterfactual": {
+    "method": "Per-intent creation cost/latency; missing static answer generations use the median real short-run static creation.",
+    "directly_covered_hits": 4572,
+    "direct_coverage_pct": 62.12,
+    "estimated_baseline_completion_tokens_for_hits": 1006436,
+    "estimated_saved_completion_tokens_for_hits": 1004333,
+    "estimated_completion_token_reduction_pct": 99.791,
+    "estimated_baseline_model_cost_usd_for_hits_excluding_embeddings": 4.022789,
+    "estimated_saved_model_cost_usd_for_hits_excluding_embeddings": 4.020641,
+    "estimated_model_cost_reduction_pct": 99.947,
+    "estimated_baseline_latency_ms_for_hits": 23255081.02,
+    "estimated_saved_latency_ms_for_hits": 23044131.996,
+    "estimated_hit_latency_reduction_pct": 99.093
+  },
+  "fallback_medians": {
+    "static_cost": 0.000521,
+    "static_answer_tokens": 105,
+    "static_total_tokens": 127,
+    "static_latency": 2836.61,
+    "answer_only_cost": 0.00049,
+    "dynamic_cost": 4.8e-05,
+    "dynamic_total_tokens": 88.0,
+    "dynamic_latency": 1914.6835
+  },
+  "limitations": [
+    "The first 542 long-run requests are excluded because the cache was already populated by the short run.",
+    "The long run mocked gpt-5.4-mini answer generation; its answer-token totals and miss latency are not real measurements.",
+    "Embedding token counts are not present in the logs, so dollar costs exclude embedding charges.",
+    "The reported semantic false-hit rate covers intent equivalence; cached-answer usability was not annotated.",
+    "A false-miss rate requires reference labels for rejected candidates and misses and is not reported.",
+    "Intent-level counterfactuals assume a repeated request would have costs similar to the first observed creation of that intent."
+  ]
+}

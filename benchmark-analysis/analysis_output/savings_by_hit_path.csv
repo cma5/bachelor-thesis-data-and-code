@@ -1,0 +1,5 @@
+source,n,direct_coverage_pct,estimated_saved_completion_tokens,estimated_saved_cost_usd,median_latency_saving_pct
+exact_cache,6641,58.73,920888,3.776673,99.95
+exact_mcp,596,100.0,67708,0.173366,99.0
+semantic_judge_cache,113,58.41,14882,0.068194,54.99
+semantic_judge_mcp,10,100.0,855,0.002409,38.85
